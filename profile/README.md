@@ -28,6 +28,7 @@
 | 최수인 | 옷장, 보관 위치·상태, 이미지 인식을 통한 옷 분류, AI 이미지 합성(핏 확인하기)  |
 
 ## 🛠️ 기술 스택
+<img width="1329" height="566" alt="image" src="https://github.com/user-attachments/assets/0ff7c90c-598f-4f0f-832a-865c43fc485d" />
 
 ### Backend
 - Java 21
