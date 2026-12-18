@@ -1,7 +1,6 @@
-> Spring AI 1팀 겹겹 · Gen AI 기반 Backend 개발자 양성과정 최종 프로젝트
+<img width="210" height="36" alt="logo" src="https://github.com/user-attachments/assets/dc05e48a-a3f7-40d3-b228-3d6bb51d386a" />
 
-<!-- 스크린샷: 서비스 대표 이미지(로고 또는 오늘의 옷차림 화면) -->
-![mAILOOK](./docs/images/cover.png)
+> Spring AI 1팀 겹겹 · Gen AI 기반 Backend 개발자 양성과정 최종 프로젝트
 
 # 프로젝트 개요
 내 동선의 날씨를 보고, 옷장에서 오늘 입을 옷을 골라주는 AI 옷차림 추천 서비스
@@ -36,7 +35,8 @@ mAILOOK은 하루 동선의 날씨, 내 옷장, 입어 본 뒤의 피드백을 �
 | 착용 기록 · 피드백 | 입은 옷을 기록하고, 추웠는지·더웠는지와 영향받은 부위를 남깁니다. |
 | 체질 보정 · 다음 날 추천 | 피드백이 쌓이면 보정값과 성향 문장을 정리하고, 다음 날 추천을 미리 만들어 둡니다. |
 
-![서비스 흐름](./docs/images/flow.png)
+<img width="2487" height="966" alt="flow" src="https://github.com/user-attachments/assets/6c66bafc-d310-406f-82a7-9a031cf025ec" />
+
 
 ## 화면
 
